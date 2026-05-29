@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@mail.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Coder User",
+      "email": "coder@mail.com",
+      "password": "123456",
+      "role": "coder"
+    },
+    {
+      "name": "Jaime",
+      "email": "jaime@mail.com",
+      "password": "123456",
+      "role": "modder",
+      "id": "5ksRc6UYvc4"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Build Login",
+      "description": "Create login page",
+      "status": "in progress",
+      "userId": 2
+    },
+    {
+      "title": "harry",
+      "description": "efwdfged",
+      "status": "todo",
+      "userId": 1,
+      "id": "AolMvTfbmlA"
+    },
+    {
+      "title": "prueba",
+      "description": "123",
+      "status": "in review",
+      "userId": 2,
+      "id": "8y6ig1lC5W0"
+    },
+    {
+      "title": "test",
+      "description": "testeo",
+      "status": "done",
+      "userId": 2,
+      "id": "BpN1sOjG-Ck"
+    },
+    {
+      "title": "Create new coder users",
+      "description": "creacion de nuevos usuarios coders",
+      "status": "in progress",
+      "userId": "5ksRc6UYvc4",
+      "id": "-lITqn84-cs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
